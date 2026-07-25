@@ -29,16 +29,10 @@ from ._core.enums import (
     Relation as _Relation,
 )
 from ._core.hints import (
-    HasRepr as _HasRepr,
-    QuaternaryPointFunction as _QuaternaryPointFunction,
-    ScalarFactory as _ScalarFactory,
-    ScalarT as _ScalarT,
-    SquareRooter as _SquareRooter,
-)
-from .hints import (
     Box as _Box,
     Contour as _Contour,
     Empty as _Empty,
+    HasRepr as _HasRepr,
     Linear as _Linear,
     Mix as _Mix,
     Multipoint as _Multipoint,
@@ -46,8 +40,12 @@ from .hints import (
     Multisegment as _Multisegment,
     Point as _Point,
     Polygon as _Polygon,
+    QuaternaryPointFunction as _QuaternaryPointFunction,
+    ScalarFactory as _ScalarFactory,
+    ScalarT as _ScalarT,
     Segment as _Segment,
     Shaped as _Shaped,
+    SquareRooter as _SquareRooter,
 )
 
 
